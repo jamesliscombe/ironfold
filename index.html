@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Help with Ironfold, and what it does with your data." />
+    <title>Ironfold: support and privacy</title>
+    <style>
+      :root {
+        --page: #f4f1ec;
+        --card: #ffffff;
+        --text: #16130f;
+        --muted: #5c564e;
+        --line: #e4dfd7;
+        --link: #a3300e;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --page: #0b0a0d;
+          --card: #18161b;
+          --text: #ffffff;
+          --muted: #b9b4ad;
+          --line: #312e36;
+          --link: #ff8a66;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--text);
+        font:
+          1.0625rem/1.6 system-ui,
+          sans-serif;
+      }
+      header,
+      main,
+      footer {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 0 1rem;
+      }
+      header {
+        padding-top: 1rem;
+      }
+      .hero {
+        padding: 2rem 1.5rem;
+        border-radius: 1.75rem;
+        background: radial-gradient(circle at 88% 0, #ff5a2c, #5c1f1a 45%, #17131a 80%);
+        color: #ffffff;
+      }
+      .hero svg {
+        display: block;
+        width: 6rem;
+        height: auto;
+      }
+      h1 {
+        margin: 1rem 0 0.25rem;
+        font-size: clamp(2.5rem, 12vw, 4rem);
+        font-weight: 900;
+        letter-spacing: -0.04em;
+        line-height: 1;
+      }
+      .hero p {
+        margin: 0;
+        font-size: 1.125rem;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+      nav a {
+        padding: 0.75rem 1.5rem;
+        border-radius: 2rem;
+        background: #ff6a42;
+        color: #1c0600;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      section {
+        margin-top: 1rem;
+        padding: 1.5rem;
+        border-radius: 1.75rem;
+        background: var(--card);
+      }
+      h2 {
+        margin: 0 0 0.5rem;
+        font-size: 1.875rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+      }
+      h3 {
+        margin: 1.5rem 0 0.25rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line);
+        font-size: 1.125rem;
+        line-height: 1.4;
+      }
+      p,
+      ul {
+        margin: 0.5rem 0;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      a {
+        color: var(--link);
+        overflow-wrap: anywhere;
+      }
+      a:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 3px;
+      }
+      .muted,
+      footer {
+        color: var(--muted);
+      }
+      footer {
+        padding-block: 1.5rem 3rem;
+        font-size: 0.9375rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="hero">
+        <svg viewBox="0 0 120 100" aria-hidden="true">
+          <rect y="44" width="120" height="12" rx="6" fill="#c9c6c6" />
+          <rect x="18" y="29" width="25" height="42" rx="6" fill="#ff6a42" />
+          <rect x="47" y="15" width="25" height="70" rx="6" fill="#ff4b1f" />
+          <rect x="76" width="25" height="100" rx="6" fill="#ffc21a" />
+        </svg>
+        <h1>Ironfold</h1>
+        <p>A simple workout log that stays on your phone.</p>
+        <nav aria-label="On this page">
+          <a href="#support">Support</a>
+          <a href="#privacy">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="support">
+        <h2>Support</h2>
+        <p>
+          Found a problem or have a question? Email
+          <a href="mailto:ironfold.support@icloud.com">ironfold.support@icloud.com</a>. It helps to
+          say which iPhone you have and what you were doing. Please don’t attach a backup unless I
+          ask for one, because it holds your training history.
+        </p>
+
+        <h3>How do I move my workouts to a new phone?</h3>
+        <p>
+          On the old phone, open Settings in Ironfold and tap <strong>Export a backup</strong>. Save
+          the file somewhere the new phone can reach. On the new phone, open Settings and tap
+          <strong>Import a backup</strong>.
+        </p>
+        <p>
+          Importing replaces everything already in the app on that phone. A workout you haven’t
+          finished isn’t included in a backup, so finish it first.
+        </p>
+
+        <h3>Why don’t I get an alert when my rest ends?</h3>
+        <p>
+          The alert appears only when Ironfold isn’t open on screen. Check that Rest timer isn’t set
+          to Off in Ironfold’s settings, and that notifications are allowed for Ironfold in your
+          iPhone’s Settings.
+        </p>
+
+        <h3>Can I change or delete a finished workout?</h3>
+        <p>
+          Not yet. You can change a workout, or discard it, until you finish it. To clear
+          everything, delete the app.
+        </p>
+
+        <h3>How do I switch between kilograms and pounds?</h3>
+        <p>
+          Open Settings in Ironfold and choose under Weight. Distance and light or dark mode are
+          there too.
+        </p>
+      </section>
+
+      <section id="privacy">
+        <h2>Privacy policy</h2>
+        <p class="muted">Last updated 30 December 2026</p>
+        <p>
+          <strong>Ironfold doesn’t send your training data to me or anyone else.</strong> There is
+          no account, no advertising, no analytics and no tracking. The app works without an
+          internet connection.
+        </p>
+
+        <h3>Who is responsible</h3>
+        <p>
+          Ironfold is made by James Liscombe, in the United Kingdom. For anything about privacy,
+          email <a href="mailto:ironfold.support@icloud.com">ironfold.support@icloud.com</a>.
+        </p>
+
+        <h3>What the app keeps on your phone</h3>
+        <ul>
+          <li>your workouts: dates, times, exercises, weights, reps, durations and distances</li>
+          <li>exercises you create</li>
+          <li>your settings: units, rest time, and light or dark mode</li>
+        </ul>
+        <p>
+          The app uses this only to show your workouts, progress and rest timer. I can’t see it. It
+          doesn’t read Apple Health, your location, contacts or photos.
+        </p>
+
+        <h3>Notifications</h3>
+        <p>
+          Ironfold asks to send notifications so it can tell you when your rest ends. Your phone
+          creates that alert itself, and it says only “Rest finished”. You can turn it off at any
+          time in your iPhone’s Settings.
+        </p>
+
+        <h3>Backups</h3>
+        <p>
+          If you export a backup, you choose where the file goes. It isn’t encrypted, so anyone who
+          has the file can read it. The app also keeps a temporary copy on your phone until your
+          next export, or until iOS clears it.
+        </p>
+        <p>
+          If you back up your iPhone with iCloud or a computer, that backup can include Ironfold’s
+          data. Apple’s
+          <a href="https://www.apple.com/uk/legal/privacy/">privacy policy</a> covers iCloud.
+        </p>
+
+        <h3>Reports from Apple</h3>
+        <p>
+          If you share analytics with app developers in your iPhone’s Settings, Apple may send me
+          crash reports and usage figures. If you test Ironfold through TestFlight, Apple sends me
+          crash reports, usage information and any feedback you submit. Ironfold doesn’t add your
+          workouts to these reports. I use them only to fix and improve the app.
+        </p>
+
+        <h3>If you email me</h3>
+        <p>
+          I receive your email address and whatever you write or attach. I use it only to help you,
+          which is my legitimate interest under UK data protection law. My email provider stores it
+          for me. I delete it within 12 months of our last message, or sooner if you ask.
+        </p>
+
+        <h3>Deleting your data</h3>
+        <p>
+          Deleting the app deletes everything it keeps on your phone. Backup files you saved
+          elsewhere, and backups of your iPhone, stay until you delete them.
+        </p>
+
+        <h3>Your rights</h3>
+        <p>
+          You can ask me for a copy of any personal data I hold about you, such as your emails, or
+          ask me to correct or delete it, or object to how I use it. If you’re unhappy with my
+          answer, you can complain to the
+          <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>.
+        </p>
+
+        <h3>Changes</h3>
+        <p>
+          If the app starts handling data differently, I’ll update this page and the date at the top
+          before that version is released.
+        </p>
+      </section>
+    </main>
+
+    <footer>© 2026 James Liscombe</footer>
+  </body>
+</html>
